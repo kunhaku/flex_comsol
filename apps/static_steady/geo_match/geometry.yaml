@@ -1,0 +1,43 @@
+# Base geometry definition
+vertices:
+  1: [0.0, 0.0]    # Bottom-left
+  2: [0.04, 0.0]   # Bottom-right
+  3: [0.12, 0.06]  # Top-right
+  4: [0.04, 0.1]   # Top-left
+  5: [0.0, 0.1]    # Top-left corner
+
+# Edge definitions
+edges:
+  bottom:
+    vertices: [1, 2]
+    type: fixed
+    divisions: 4    # Number of segments (creates 5 nodes)
+
+  right:
+    vertices: [2, 3]
+    type: deform
+    divisions: 4
+
+  top_right:
+    vertices: [3, 4]
+    type: deform
+    divisions: 4
+
+  top_left:
+    vertices: [4, 5]
+    type: fixed
+    divisions: 4
+
+  left:
+    vertices: [5, 1]
+    type: load
+    divisions: 4
+
+# Material properties
+material:
+  density: 1000.0  # kg/m³
+  youngs_modulus: 1e6  # Pa
+
+# Simulation settings
+simulation:
+  gravity: [0, -9.81]  # m/s²

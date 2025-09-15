@@ -1,0 +1,6 @@
+name: case_b
+targets:
+  - {vertex: 2, pos: [1.02, 0.0]}
+focus_vertex_id: 2
+loads:
+  - {type: edge_uniform, edge: [2,3], pick: "endpoints", total_force: 0.03, direction: [1,0], trainable: false}

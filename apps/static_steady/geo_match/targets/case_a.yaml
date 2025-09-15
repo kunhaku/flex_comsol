@@ -1,0 +1,20 @@
+# Target configuration for single target matching
+name: "default_target"
+
+# Modified vertex positions (only specify changes from base geometry)
+vertices:
+  3: [0.12, 0.07]  # Slightly higher than original
+
+focus_vertex_id: 3
+
+
+# Force configuration
+forces:
+  - type: "edge"
+    edge: [1, 5]            # Vertex indices of the edge to apply force to
+    distribution: "uniform" # Options: "uniform", "center", "ends"
+    n_points: 3             # Number of load points (for uniform distribution)
+    direction: [1, 0]       # Force direction vector (will be normalized)
+    magnitude: 0.05          # Total force magnitude (N)
+    magnitude_mode: "total" # Options: "total", "per_node"
+    trainable: false        # Whether the force can be optimized during simulation
