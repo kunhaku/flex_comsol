@@ -6,10 +6,19 @@ optim:
 loss:
   lambda_shape: 1.0
   lambda_focus: 5.0
+
 multi_target:
   reduction: weighted_sum
+
 static:
-  damping: { alpha: 0.0, beta: 0.0 }
+  backend: warp  # Add this line to specify the backend
+  damping: 0.1
+  max_iter: 100
+  tolerance: 1e-6
+  device: "cuda"  # or "cpu" if no GPU
+
 mesh:
   type: polygon
+  triangulate: true       # 關鍵：啟用三角化，確保 mesh.triangles 生成
   target_edge_len: 0.05
+

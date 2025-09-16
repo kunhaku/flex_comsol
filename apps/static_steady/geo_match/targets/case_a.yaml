@@ -18,3 +18,23 @@ forces:
     magnitude: 0.05          # Total force magnitude (N)
     magnitude_mode: "total" # Options: "total", "per_node"
     trainable: false        # Whether the force can be optimized during simulation
+
+# Edge loading strategies:
+# - "uniform": Distributes forces evenly along the edge at n_points
+# - "center": Applies force at the center of the edge
+# - "ends": Applies forces at both ends of the edge
+
+# Optimization parameters
+optimization:
+  max_iterations: 500
+  tolerance_grad: 1.0e-12
+  learning_rate: 0.01
+  lambda_force: 0.1
+  lambda_deform: 0.5
+
+# Visualization settings
+visualization:
+  show_forces: true
+  show_original: true
+  show_target: true
+  force_scale: 1.0
