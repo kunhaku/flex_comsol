@@ -1,0 +1,795 @@
+2025-09-15 17:06:13,592 - __main__ - INFO - Starting geometric matching pipeline
+2025-09-15 17:06:13,593 - __main__ - INFO - Geometry: G:\flex_comsol\apps\static_steady\geo_match\geometry.yaml
+2025-09-15 17:06:13,593 - __main__ - INFO - Targets directory: G:\flex_comsol\apps\static_steady\geo_match\targets
+2025-09-15 17:06:13,593 - __main__ - INFO - Configuration: G:\flex_comsol\apps\static_steady\geo_match\config.yaml
+2025-09-15 17:06:13,601 - __main__ - INFO - Processing geometry and building mesh...
+2025-09-15 17:06:13,601 - __main__ - INFO - Mesh built with 5 nodes
+2025-09-15 17:06:13,601 - __main__ - INFO - Processing 1 target specifications...
+2025-09-15 17:06:13,602 - __main__ - INFO - Setting up static study...
+2025-09-15 17:06:13,602 - __main__ - ERROR - Failed to initialize warp solver: get_backend() takes 1 positional argument but 2 were given
+2025-09-15 17:06:13,602 - __main__ - CRITICAL - Pipeline failed with error
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 246, in main
+    study = setup_study(mesh, scenario_set, cfg)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 181, in setup_study
+    solver = get_solver(backend, static_config)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: get_backend() takes 1 positional argument but 2 were given
+2025-09-15 17:06:13,603 - __main__ - CRITICAL - Unhandled exception in main
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 246, in main
+    study = setup_study(mesh, scenario_set, cfg)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 181, in setup_study
+    solver = get_solver(backend, static_config)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: get_backend() takes 1 positional argument but 2 were given
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 306, in <module>
+    result = main(
+             ^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 259, in main
+    raise RuntimeError(f"Geometric matching pipeline failed: {str(e)}") from e
+RuntimeError: Geometric matching pipeline failed: get_backend() takes 1 positional argument but 2 were given
+2025-09-15 17:07:32,840 - __main__ - INFO - Starting geometric matching pipeline
+2025-09-15 17:07:32,840 - __main__ - INFO - Geometry: G:\flex_comsol\apps\static_steady\geo_match\geometry.yaml
+2025-09-15 17:07:32,840 - __main__ - INFO - Targets directory: G:\flex_comsol\apps\static_steady\geo_match\targets
+2025-09-15 17:07:32,840 - __main__ - INFO - Configuration: G:\flex_comsol\apps\static_steady\geo_match\config.yaml
+2025-09-15 17:07:32,849 - __main__ - INFO - Processing geometry and building mesh...
+2025-09-15 17:07:32,849 - __main__ - INFO - Mesh built with 5 nodes
+2025-09-15 17:07:32,849 - __main__ - INFO - Processing 1 target specifications...
+2025-09-15 17:07:32,849 - __main__ - INFO - Setting up static study...
+2025-09-15 17:07:32,849 - __main__ - ERROR - Failed to initialize warp solver: WarpSolver.__init__() got an unexpected keyword argument 'damping'
+2025-09-15 17:07:32,849 - __main__ - CRITICAL - Pipeline failed with error
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 246, in main
+    study = setup_study(mesh, scenario_set, cfg)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 181, in setup_study
+    solver = get_solver(name=backend, **static_config)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\physics\backends\__init__.py", line 37, in get_backend
+    return _BACKENDS[name](**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: WarpSolver.__init__() got an unexpected keyword argument 'damping'
+2025-09-15 17:07:32,850 - __main__ - CRITICAL - Unhandled exception in main
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 246, in main
+    study = setup_study(mesh, scenario_set, cfg)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 181, in setup_study
+    solver = get_solver(name=backend, **static_config)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\physics\backends\__init__.py", line 37, in get_backend
+    return _BACKENDS[name](**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: WarpSolver.__init__() got an unexpected keyword argument 'damping'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 306, in <module>
+    result = main(
+             ^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 259, in main
+    raise RuntimeError(f"Geometric matching pipeline failed: {str(e)}") from e
+RuntimeError: Geometric matching pipeline failed: WarpSolver.__init__() got an unexpected keyword argument 'damping'
+2025-09-15 17:12:50,919 - __main__ - INFO - Starting geometric matching pipeline
+2025-09-15 17:12:50,919 - __main__ - INFO - Geometry: G:\flex_comsol\apps\static_steady\geo_match\geometry.yaml
+2025-09-15 17:12:50,919 - __main__ - INFO - Targets directory: G:\flex_comsol\apps\static_steady\geo_match\targets
+2025-09-15 17:12:50,919 - __main__ - INFO - Configuration: G:\flex_comsol\apps\static_steady\geo_match\config.yaml
+2025-09-15 17:12:50,927 - __main__ - INFO - Processing geometry and building mesh...
+2025-09-15 17:12:50,927 - __main__ - INFO - Mesh built with 5 nodes
+2025-09-15 17:12:50,927 - __main__ - INFO - Processing 1 target specifications...
+2025-09-15 17:12:50,927 - __main__ - INFO - Setting up static study...
+2025-09-15 17:12:50,927 - __main__ - ERROR - Failed to initialize warp solver: WarpSolver.__init__() got an unexpected keyword argument 'damping'
+2025-09-15 17:12:50,927 - __main__ - CRITICAL - Pipeline failed with error
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 246, in main
+    study = setup_study(mesh, scenario_set, cfg)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 181, in setup_study
+    solver = get_solver(name=backend, **static_config)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\physics\backends\__init__.py", line 37, in get_backend
+    return _BACKENDS[name](**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: WarpSolver.__init__() got an unexpected keyword argument 'damping'
+2025-09-15 17:12:50,928 - __main__ - CRITICAL - Unhandled exception in main
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 246, in main
+    study = setup_study(mesh, scenario_set, cfg)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 181, in setup_study
+    solver = get_solver(name=backend, **static_config)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\physics\backends\__init__.py", line 37, in get_backend
+    return _BACKENDS[name](**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: WarpSolver.__init__() got an unexpected keyword argument 'damping'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 306, in <module>
+    result = main(
+             ^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 259, in main
+    raise RuntimeError(f"Geometric matching pipeline failed: {str(e)}") from e
+RuntimeError: Geometric matching pipeline failed: WarpSolver.__init__() got an unexpected keyword argument 'damping'
+2025-09-15 17:18:35,096 - __main__ - INFO - Starting geometric matching pipeline
+2025-09-15 17:18:35,097 - __main__ - INFO - Geometry: G:\flex_comsol\apps\static_steady\geo_match\geometry.yaml
+2025-09-15 17:18:35,097 - __main__ - INFO - Targets directory: G:\flex_comsol\apps\static_steady\geo_match\targets
+2025-09-15 17:18:35,097 - __main__ - INFO - Configuration: G:\flex_comsol\apps\static_steady\geo_match\config.yaml
+2025-09-15 17:18:35,105 - __main__ - INFO - Processing geometry and building mesh...
+2025-09-15 17:18:35,105 - __main__ - INFO - Mesh built with 5 nodes
+2025-09-15 17:18:35,105 - __main__ - INFO - Processing 1 target specifications...
+2025-09-15 17:18:35,105 - __main__ - INFO - Setting up static study...
+2025-09-15 17:18:35,197 - __main__ - INFO - Using warp backend for physics simulation
+2025-09-15 17:18:35,197 - __main__ - INFO - Starting optimization...
+2025-09-15 17:18:35,197 - __main__ - CRITICAL - Pipeline failed with error
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 250, in main
+    result = study.run_train(trainables=study.physics.trainables())
+                                        ^^^^^^^^^^^^^
+AttributeError: 'StaticStudy' object has no attribute 'physics'
+2025-09-15 17:18:35,198 - __main__ - CRITICAL - Unhandled exception in main
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 250, in main
+    result = study.run_train(trainables=study.physics.trainables())
+                                        ^^^^^^^^^^^^^
+AttributeError: 'StaticStudy' object has no attribute 'physics'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 307, in <module>
+    result = main(
+             ^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 260, in main
+    raise RuntimeError(f"Geometric matching pipeline failed: {str(e)}") from e
+RuntimeError: Geometric matching pipeline failed: 'StaticStudy' object has no attribute 'physics'
+2025-09-15 17:19:57,210 - __main__ - INFO - Starting geometric matching pipeline
+2025-09-15 17:19:57,210 - __main__ - INFO - Geometry: G:\flex_comsol\apps\static_steady\geo_match\geometry.yaml
+2025-09-15 17:19:57,210 - __main__ - INFO - Targets directory: G:\flex_comsol\apps\static_steady\geo_match\targets
+2025-09-15 17:19:57,210 - __main__ - INFO - Configuration: G:\flex_comsol\apps\static_steady\geo_match\config.yaml
+2025-09-15 17:19:57,218 - __main__ - INFO - Processing geometry and building mesh...
+2025-09-15 17:19:57,218 - __main__ - INFO - Mesh built with 5 nodes
+2025-09-15 17:19:57,218 - __main__ - INFO - Processing 1 target specifications...
+2025-09-15 17:19:57,218 - __main__ - INFO - Setting up static study...
+2025-09-15 17:19:57,282 - __main__ - INFO - Using warp backend for physics simulation
+2025-09-15 17:19:57,282 - __main__ - INFO - Starting optimization...
+2025-09-15 17:19:57,282 - __main__ - CRITICAL - Pipeline failed with error
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 250, in main
+    result = study.run_train(trainables=study.solver.trainables())
+                                        ^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'WarpSolver' object has no attribute 'trainables'
+2025-09-15 17:19:57,284 - __main__ - CRITICAL - Unhandled exception in main
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 250, in main
+    result = study.run_train(trainables=study.solver.trainables())
+                                        ^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'WarpSolver' object has no attribute 'trainables'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 307, in <module>
+    result = main(
+             ^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 260, in main
+    raise RuntimeError(f"Geometric matching pipeline failed: {str(e)}") from e
+RuntimeError: Geometric matching pipeline failed: 'WarpSolver' object has no attribute 'trainables'
+2025-09-15 17:20:45,786 - __main__ - INFO - Starting geometric matching pipeline
+2025-09-15 17:20:45,786 - __main__ - INFO - Geometry: G:\flex_comsol\apps\static_steady\geo_match\geometry.yaml
+2025-09-15 17:20:45,786 - __main__ - INFO - Targets directory: G:\flex_comsol\apps\static_steady\geo_match\targets
+2025-09-15 17:20:45,786 - __main__ - INFO - Configuration: G:\flex_comsol\apps\static_steady\geo_match\config.yaml
+2025-09-15 17:20:45,794 - __main__ - INFO - Processing geometry and building mesh...
+2025-09-15 17:20:45,794 - __main__ - INFO - Mesh built with 5 nodes
+2025-09-15 17:20:45,794 - __main__ - INFO - Processing 1 target specifications...
+2025-09-15 17:20:45,794 - __main__ - INFO - Setting up static study...
+2025-09-15 17:20:45,795 - __main__ - ERROR - Failed to initialize solver: get_backend() takes 1 positional argument but 2 were given
+2025-09-15 17:20:45,795 - __main__ - CRITICAL - Pipeline failed with error
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 255, in main
+    study = setup_study(mesh, scenario_set, cfg)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 183, in setup_study
+    solver = StaticSolver(static_config)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\physics\static.py", line 10, in __init__
+    self._solver = get_solver(cfg.get("backend", "warp"), cfg)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: get_backend() takes 1 positional argument but 2 were given
+2025-09-15 17:20:45,795 - __main__ - CRITICAL - Unhandled exception in main
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 255, in main
+    study = setup_study(mesh, scenario_set, cfg)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 183, in setup_study
+    solver = StaticSolver(static_config)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\physics\static.py", line 10, in __init__
+    self._solver = get_solver(cfg.get("backend", "warp"), cfg)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: get_backend() takes 1 positional argument but 2 were given
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 315, in <module>
+    result = main(
+             ^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 268, in main
+    raise RuntimeError(f"Geometric matching pipeline failed: {str(e)}") from e
+RuntimeError: Geometric matching pipeline failed: get_backend() takes 1 positional argument but 2 were given
+2025-09-15 17:21:28,246 - __main__ - INFO - Starting geometric matching pipeline
+2025-09-15 17:21:28,246 - __main__ - INFO - Geometry: G:\flex_comsol\apps\static_steady\geo_match\geometry.yaml
+2025-09-15 17:21:28,246 - __main__ - INFO - Targets directory: G:\flex_comsol\apps\static_steady\geo_match\targets
+2025-09-15 17:21:28,246 - __main__ - INFO - Configuration: G:\flex_comsol\apps\static_steady\geo_match\config.yaml
+2025-09-15 17:21:28,253 - __main__ - INFO - Processing geometry and building mesh...
+2025-09-15 17:21:28,255 - __main__ - INFO - Mesh built with 5 nodes
+2025-09-15 17:21:28,255 - __main__ - INFO - Processing 1 target specifications...
+2025-09-15 17:21:28,255 - __main__ - INFO - Setting up static study...
+2025-09-15 17:21:28,255 - __main__ - ERROR - Failed to initialize solver: WarpSolver.__init__() got an unexpected keyword argument 'damping'
+2025-09-15 17:21:28,255 - __main__ - CRITICAL - Pipeline failed with error
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 255, in main
+    study = setup_study(mesh, scenario_set, cfg)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 183, in setup_study
+    solver = StaticSolver(static_config)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\physics\static.py", line 10, in __init__
+    self._solver = get_solver(name=cfg.get("backend", "warp"), **cfg)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\physics\backends\__init__.py", line 37, in get_backend
+    return _BACKENDS[name](**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: WarpSolver.__init__() got an unexpected keyword argument 'damping'
+2025-09-15 17:21:28,256 - __main__ - CRITICAL - Unhandled exception in main
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 255, in main
+    study = setup_study(mesh, scenario_set, cfg)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 183, in setup_study
+    solver = StaticSolver(static_config)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\physics\static.py", line 10, in __init__
+    self._solver = get_solver(name=cfg.get("backend", "warp"), **cfg)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\physics\backends\__init__.py", line 37, in get_backend
+    return _BACKENDS[name](**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: WarpSolver.__init__() got an unexpected keyword argument 'damping'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 315, in <module>
+    result = main(
+             ^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 268, in main
+    raise RuntimeError(f"Geometric matching pipeline failed: {str(e)}") from e
+RuntimeError: Geometric matching pipeline failed: WarpSolver.__init__() got an unexpected keyword argument 'damping'
+2025-09-15 17:50:01,464 - __main__ - INFO - Starting geometric matching pipeline
+2025-09-15 17:50:01,465 - __main__ - INFO - Geometry: G:\flex_comsol\apps\static_steady\geo_match\geometry.yaml
+2025-09-15 17:50:01,465 - __main__ - INFO - Targets directory: G:\flex_comsol\apps\static_steady\geo_match\targets
+2025-09-15 17:50:01,465 - __main__ - INFO - Configuration: G:\flex_comsol\apps\static_steady\geo_match\config.yaml
+2025-09-15 17:50:01,472 - __main__ - INFO - Processing geometry and building mesh...
+2025-09-15 17:50:01,472 - __main__ - INFO - Mesh built with 5 nodes
+2025-09-15 17:50:01,472 - __main__ - INFO - Processing 1 target specifications...
+2025-09-15 17:50:01,472 - __main__ - INFO - Setting up static study...
+2025-09-15 17:50:01,472 - __main__ - ERROR - Failed to initialize solver: WarpSolver.__init__() got an unexpected keyword argument 'optim'
+2025-09-15 17:50:01,472 - __main__ - CRITICAL - Pipeline failed with error
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 259, in main
+    study = setup_study(mesh, scenario_set, cfg)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 180, in setup_study
+    solver = StaticSolver(config)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\physics\static.py", line 14, in __init__
+    self._solver = get_solver(name=backend, **solver_cfg)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\physics\backends\__init__.py", line 37, in get_backend
+    return _BACKENDS[name](**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: WarpSolver.__init__() got an unexpected keyword argument 'optim'
+2025-09-15 17:50:01,473 - __main__ - CRITICAL - Unhandled exception in main
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 259, in main
+    study = setup_study(mesh, scenario_set, cfg)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 180, in setup_study
+    solver = StaticSolver(config)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\physics\static.py", line 14, in __init__
+    self._solver = get_solver(name=backend, **solver_cfg)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\physics\backends\__init__.py", line 37, in get_backend
+    return _BACKENDS[name](**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: WarpSolver.__init__() got an unexpected keyword argument 'optim'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 319, in <module>
+    result = main(
+             ^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 272, in main
+    raise RuntimeError(f"Geometric matching pipeline failed: {str(e)}") from e
+RuntimeError: Geometric matching pipeline failed: WarpSolver.__init__() got an unexpected keyword argument 'optim'
+2025-09-15 17:51:00,645 - __main__ - INFO - Starting geometric matching pipeline
+2025-09-15 17:51:00,645 - __main__ - INFO - Geometry: G:\flex_comsol\apps\static_steady\geo_match\geometry.yaml
+2025-09-15 17:51:00,645 - __main__ - INFO - Targets directory: G:\flex_comsol\apps\static_steady\geo_match\targets
+2025-09-15 17:51:00,645 - __main__ - INFO - Configuration: G:\flex_comsol\apps\static_steady\geo_match\config.yaml
+2025-09-15 17:51:00,654 - __main__ - INFO - Processing geometry and building mesh...
+2025-09-15 17:51:00,654 - __main__ - INFO - Mesh built with 5 nodes
+2025-09-15 17:51:00,654 - __main__ - INFO - Processing 1 target specifications...
+2025-09-15 17:51:00,654 - __main__ - INFO - Setting up static study...
+2025-09-15 17:51:00,654 - __main__ - ERROR - Failed to initialize solver: WarpSolver.__init__() got an unexpected keyword argument 'damping'
+2025-09-15 17:51:00,654 - __main__ - CRITICAL - Pipeline failed with error
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 259, in main
+    study = setup_study(mesh, scenario_set, cfg)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 180, in setup_study
+    solver = StaticSolver(config)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\physics\static.py", line 23, in __init__
+    self._solver = get_solver(name=backend, **static_cfg)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\physics\backends\__init__.py", line 37, in get_backend
+    return _BACKENDS[name](**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: WarpSolver.__init__() got an unexpected keyword argument 'damping'
+2025-09-15 17:51:00,655 - __main__ - CRITICAL - Unhandled exception in main
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 259, in main
+    study = setup_study(mesh, scenario_set, cfg)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 180, in setup_study
+    solver = StaticSolver(config)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\physics\static.py", line 23, in __init__
+    self._solver = get_solver(name=backend, **static_cfg)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\physics\backends\__init__.py", line 37, in get_backend
+    return _BACKENDS[name](**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: WarpSolver.__init__() got an unexpected keyword argument 'damping'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 319, in <module>
+    result = main(
+             ^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 272, in main
+    raise RuntimeError(f"Geometric matching pipeline failed: {str(e)}") from e
+RuntimeError: Geometric matching pipeline failed: WarpSolver.__init__() got an unexpected keyword argument 'damping'
+2025-09-15 17:51:53,229 - __main__ - INFO - Starting geometric matching pipeline
+2025-09-15 17:51:53,229 - __main__ - INFO - Geometry: G:\flex_comsol\apps\static_steady\geo_match\geometry.yaml
+2025-09-15 17:51:53,229 - __main__ - INFO - Targets directory: G:\flex_comsol\apps\static_steady\geo_match\targets
+2025-09-15 17:51:53,229 - __main__ - INFO - Configuration: G:\flex_comsol\apps\static_steady\geo_match\config.yaml
+2025-09-15 17:51:53,237 - __main__ - INFO - Processing geometry and building mesh...
+2025-09-15 17:51:53,237 - __main__ - INFO - Mesh built with 5 nodes
+2025-09-15 17:51:53,237 - __main__ - INFO - Processing 1 target specifications...
+2025-09-15 17:51:53,237 - __main__ - INFO - Setting up static study...
+2025-09-15 17:51:53,237 - __main__ - ERROR - Failed to initialize solver: WarpSolver.__init__() got an unexpected keyword argument 'damping'
+2025-09-15 17:51:53,237 - __main__ - CRITICAL - Pipeline failed with error
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 259, in main
+    study = setup_study(mesh, scenario_set, cfg)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 180, in setup_study
+    solver = StaticSolver(config)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\physics\static.py", line 23, in __init__
+    self._solver = get_solver(name=backend, **static_cfg)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\physics\backends\__init__.py", line 37, in get_backend
+    return _BACKENDS[name](**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: WarpSolver.__init__() got an unexpected keyword argument 'damping'
+2025-09-15 17:51:53,238 - __main__ - CRITICAL - Unhandled exception in main
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 259, in main
+    study = setup_study(mesh, scenario_set, cfg)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 180, in setup_study
+    solver = StaticSolver(config)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\physics\static.py", line 23, in __init__
+    self._solver = get_solver(name=backend, **static_cfg)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\physics\backends\__init__.py", line 37, in get_backend
+    return _BACKENDS[name](**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: WarpSolver.__init__() got an unexpected keyword argument 'damping'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 319, in <module>
+    result = main(
+             ^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 272, in main
+    raise RuntimeError(f"Geometric matching pipeline failed: {str(e)}") from e
+RuntimeError: Geometric matching pipeline failed: WarpSolver.__init__() got an unexpected keyword argument 'damping'
+2025-09-15 18:12:45,449 - __main__ - INFO - Starting geometric matching pipeline
+2025-09-15 18:12:45,449 - __main__ - INFO - Geometry: G:\flex_comsol\apps\static_steady\geo_match\geometry.yaml
+2025-09-15 18:12:45,449 - __main__ - INFO - Targets directory: G:\flex_comsol\apps\static_steady\geo_match\targets
+2025-09-15 18:12:45,450 - __main__ - INFO - Configuration: G:\flex_comsol\apps\static_steady\geo_match\config.yaml
+2025-09-15 18:12:45,457 - __main__ - INFO - Processing geometry and building mesh...
+2025-09-15 18:12:45,457 - __main__ - INFO - Mesh built with 5 nodes
+2025-09-15 18:12:45,457 - __main__ - INFO - Processing 1 target specifications...
+2025-09-15 18:12:45,458 - __main__ - INFO - Setting up static study...
+2025-09-15 18:12:45,458 - __main__ - ERROR - Failed to initialize solver: WarpSolver.__init__() got an unexpected keyword argument 'damping'
+2025-09-15 18:12:45,458 - __main__ - CRITICAL - Pipeline failed with error
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 259, in main
+    study = setup_study(mesh, scenario_set, cfg)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 180, in setup_study
+    solver = StaticSolver(config)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\physics\static.py", line 23, in __init__
+    self._solver = get_solver(name=backend, **static_cfg)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\physics\backends\__init__.py", line 37, in get_backend
+    return _BACKENDS[name](**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: WarpSolver.__init__() got an unexpected keyword argument 'damping'
+2025-09-15 18:12:45,459 - __main__ - CRITICAL - Unhandled exception in main
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 259, in main
+    study = setup_study(mesh, scenario_set, cfg)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 180, in setup_study
+    solver = StaticSolver(config)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\physics\static.py", line 23, in __init__
+    self._solver = get_solver(name=backend, **static_cfg)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\physics\backends\__init__.py", line 37, in get_backend
+    return _BACKENDS[name](**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: WarpSolver.__init__() got an unexpected keyword argument 'damping'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 319, in <module>
+    result = main(
+             ^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 272, in main
+    raise RuntimeError(f"Geometric matching pipeline failed: {str(e)}") from e
+RuntimeError: Geometric matching pipeline failed: WarpSolver.__init__() got an unexpected keyword argument 'damping'
+2025-09-15 18:23:04,419 - __main__ - INFO - Starting geometric matching pipeline
+2025-09-15 18:23:04,419 - __main__ - INFO - Geometry: G:\flex_comsol\apps\static_steady\geo_match\geometry.yaml
+2025-09-15 18:23:04,419 - __main__ - INFO - Targets directory: G:\flex_comsol\apps\static_steady\geo_match\targets
+2025-09-15 18:23:04,419 - __main__ - INFO - Configuration: G:\flex_comsol\apps\static_steady\geo_match\config.yaml
+2025-09-15 18:23:04,427 - __main__ - INFO - Processing geometry and building mesh...
+2025-09-15 18:23:04,427 - __main__ - INFO - Mesh built with 5 nodes
+2025-09-15 18:23:04,427 - __main__ - INFO - Processing 1 target specifications...
+2025-09-15 18:23:04,427 - __main__ - INFO - Setting up static study...
+2025-09-15 18:23:04,427 - __main__ - ERROR - Failed to initialize solver: WarpSolver.__init__() got an unexpected keyword argument 'damping'
+2025-09-15 18:23:04,427 - __main__ - CRITICAL - Pipeline failed with error
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 259, in main
+    study = setup_study(mesh, scenario_set, cfg)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 180, in setup_study
+    solver = StaticSolver(config)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\physics\static.py", line 23, in __init__
+    self._solver = get_solver(name=backend, **static_cfg)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\physics\backends\__init__.py", line 37, in get_backend
+    return _BACKENDS[name](**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: WarpSolver.__init__() got an unexpected keyword argument 'damping'
+2025-09-15 18:23:04,429 - __main__ - CRITICAL - Unhandled exception in main
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 259, in main
+    study = setup_study(mesh, scenario_set, cfg)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 180, in setup_study
+    solver = StaticSolver(config)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\physics\static.py", line 23, in __init__
+    self._solver = get_solver(name=backend, **static_cfg)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\physics\backends\__init__.py", line 37, in get_backend
+    return _BACKENDS[name](**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: WarpSolver.__init__() got an unexpected keyword argument 'damping'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 319, in <module>
+    result = main(
+             ^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 272, in main
+    raise RuntimeError(f"Geometric matching pipeline failed: {str(e)}") from e
+RuntimeError: Geometric matching pipeline failed: WarpSolver.__init__() got an unexpected keyword argument 'damping'
+2025-09-15 23:21:23,409 - __main__ - INFO - Starting geometric matching pipeline
+2025-09-15 23:21:23,410 - __main__ - INFO - Geometry: G:\flex_comsol\apps\static_steady\geo_match\geometry.yaml
+2025-09-15 23:21:23,410 - __main__ - INFO - Targets directory: G:\flex_comsol\apps\static_steady\geo_match\targets
+2025-09-15 23:21:23,410 - __main__ - INFO - Configuration: G:\flex_comsol\apps\static_steady\geo_match\config.yaml
+2025-09-15 23:21:23,418 - __main__ - INFO - Processing geometry and building mesh...
+2025-09-15 23:21:23,418 - __main__ - INFO - Mesh built with 5 nodes
+2025-09-15 23:21:23,418 - __main__ - INFO - Processing 1 target specifications...
+2025-09-15 23:21:23,418 - __main__ - INFO - Setting up static study...
+2025-09-15 23:21:23,418 - __main__ - ERROR - Failed to initialize solver: WarpSolver.__init__() got an unexpected keyword argument 'damping'
+2025-09-15 23:21:23,419 - __main__ - CRITICAL - Pipeline failed with error
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 259, in main
+    study = setup_study(mesh, scenario_set, cfg)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 180, in setup_study
+    solver = StaticSolver(config)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\physics\static.py", line 23, in __init__
+    self._solver = get_solver(name=backend, **static_cfg)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\physics\backends\__init__.py", line 37, in get_backend
+    return _BACKENDS[name](**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: WarpSolver.__init__() got an unexpected keyword argument 'damping'
+2025-09-15 23:21:23,424 - __main__ - CRITICAL - Unhandled exception in main
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 259, in main
+    study = setup_study(mesh, scenario_set, cfg)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 180, in setup_study
+    solver = StaticSolver(config)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\physics\static.py", line 23, in __init__
+    self._solver = get_solver(name=backend, **static_cfg)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\physics\backends\__init__.py", line 37, in get_backend
+    return _BACKENDS[name](**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: WarpSolver.__init__() got an unexpected keyword argument 'damping'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 319, in <module>
+    result = main(
+             ^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 272, in main
+    raise RuntimeError(f"Geometric matching pipeline failed: {str(e)}") from e
+RuntimeError: Geometric matching pipeline failed: WarpSolver.__init__() got an unexpected keyword argument 'damping'
+2025-09-15 23:49:13,594 - __main__ - INFO - Starting geometric matching pipeline
+2025-09-15 23:49:13,594 - __main__ - INFO - Geometry: G:\flex_comsol\apps\static_steady\geo_match\geometry.yaml
+2025-09-15 23:49:13,594 - __main__ - INFO - Targets directory: G:\flex_comsol\apps\static_steady\geo_match\targets
+2025-09-15 23:49:13,594 - __main__ - INFO - Configuration: G:\flex_comsol\apps\static_steady\geo_match\config.yaml
+2025-09-15 23:49:13,603 - __main__ - INFO - Processing geometry and building mesh...
+2025-09-15 23:49:13,603 - __main__ - CRITICAL - Pipeline failed with error
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 263, in main
+    mesh, _, edge_map, vertex_map, fixed_mask, chains = setup_geometry(
+                                                        ^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 108, in setup_geometry
+    nodes_np = mesh.positions.numpy() if hasattr(mesh.positions, 'numpy') else np.array(mesh.positions)
+                                                 ^^^^^^^^^^^^^^
+AttributeError: 'Mesh' object has no attribute 'positions'
+2025-09-15 23:49:13,605 - __main__ - CRITICAL - Unhandled exception in main
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 263, in main
+    mesh, _, edge_map, vertex_map, fixed_mask, chains = setup_geometry(
+                                                        ^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 108, in setup_geometry
+    nodes_np = mesh.positions.numpy() if hasattr(mesh.positions, 'numpy') else np.array(mesh.positions)
+                                                 ^^^^^^^^^^^^^^
+AttributeError: 'Mesh' object has no attribute 'positions'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 297, in <module>
+    result = main(
+             ^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 292, in main
+    raise RuntimeError(f"Geometric matching pipeline failed: {str(e)}") from e
+RuntimeError: Geometric matching pipeline failed: 'Mesh' object has no attribute 'positions'
+2025-09-16 00:01:56,532 - __main__ - INFO - Starting geometric matching pipeline
+2025-09-16 00:01:56,533 - __main__ - INFO - Geometry: G:\flex_comsol\apps\static_steady\geo_match\geometry.yaml
+2025-09-16 00:01:56,533 - __main__ - INFO - Targets directory: G:\flex_comsol\apps\static_steady\geo_match\targets
+2025-09-16 00:01:56,533 - __main__ - INFO - Configuration: G:\flex_comsol\apps\static_steady\geo_match\config.yaml
+2025-09-16 00:01:56,541 - __main__ - INFO - Processing geometry and building mesh...
+2025-09-16 00:01:56,541 - __main__ - CRITICAL - Pipeline failed with error
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 263, in main
+    mesh, _, edge_map, vertex_map, fixed_mask, chains = setup_geometry(
+                                                        ^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 108, in setup_geometry
+    nodes_np = mesh.positions.numpy() if hasattr(mesh.positions, 'numpy') else np.array(mesh.positions)
+                                                 ^^^^^^^^^^^^^^
+AttributeError: 'Mesh' object has no attribute 'positions'
+2025-09-16 00:01:56,543 - __main__ - CRITICAL - Unhandled exception in main
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 263, in main
+    mesh, _, edge_map, vertex_map, fixed_mask, chains = setup_geometry(
+                                                        ^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 108, in setup_geometry
+    nodes_np = mesh.positions.numpy() if hasattr(mesh.positions, 'numpy') else np.array(mesh.positions)
+                                                 ^^^^^^^^^^^^^^
+AttributeError: 'Mesh' object has no attribute 'positions'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 297, in <module>
+    result = main(
+             ^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 292, in main
+    raise RuntimeError(f"Geometric matching pipeline failed: {str(e)}") from e
+RuntimeError: Geometric matching pipeline failed: 'Mesh' object has no attribute 'positions'
+2025-09-16 00:15:23,790 - __main__ - INFO - Starting geometric matching pipeline
+2025-09-16 00:15:23,790 - __main__ - INFO - Geometry: G:\flex_comsol\apps\static_steady\geo_match\geometry.yaml
+2025-09-16 00:15:23,790 - __main__ - INFO - Targets directory: G:\flex_comsol\apps\static_steady\geo_match\targets
+2025-09-16 00:15:23,790 - __main__ - INFO - Configuration: G:\flex_comsol\apps\static_steady\geo_match\config.yaml
+2025-09-16 00:15:23,799 - __main__ - INFO - Processing geometry and building mesh...
+2025-09-16 00:15:23,799 - __main__ - CRITICAL - Pipeline failed with error
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 265, in main
+    mesh, _, edge_map, vertex_map, fixed_mask, chains = setup_geometry(
+                                                        ^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 122, in setup_geometry
+    chains = build_edge_chains(nodes_np, edges_np, edge_divs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\mesh\chain\build_chains.py", line 67, in build_edge_chains
+    divisions = edge_divisions.get(edge_idx, 0)
+                ^^^^^^^^^^^^^^^^^^
+AttributeError: 'numpy.ndarray' object has no attribute 'get'
+2025-09-16 00:15:23,801 - __main__ - CRITICAL - Unhandled exception in main
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 265, in main
+    mesh, _, edge_map, vertex_map, fixed_mask, chains = setup_geometry(
+                                                        ^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 122, in setup_geometry
+    chains = build_edge_chains(nodes_np, edges_np, edge_divs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\mesh\chain\build_chains.py", line 67, in build_edge_chains
+    divisions = edge_divisions.get(edge_idx, 0)
+                ^^^^^^^^^^^^^^^^^^
+AttributeError: 'numpy.ndarray' object has no attribute 'get'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 299, in <module>
+    result = main(
+             ^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 294, in main
+    raise RuntimeError(f"Geometric matching pipeline failed: {str(e)}") from e
+RuntimeError: Geometric matching pipeline failed: 'numpy.ndarray' object has no attribute 'get'
+2025-09-16 02:26:39,228 - __main__ - INFO - Starting geometric matching pipeline
+2025-09-16 02:26:39,228 - __main__ - INFO - Geometry: G:\flex_comsol\apps\static_steady\geo_match\geometry.yaml
+2025-09-16 02:26:39,228 - __main__ - INFO - Targets directory: G:\flex_comsol\apps\static_steady\geo_match\targets
+2025-09-16 02:26:39,228 - __main__ - INFO - Configuration: G:\flex_comsol\apps\static_steady\geo_match\config.yaml
+2025-09-16 02:26:39,237 - __main__ - INFO - Processing geometry and building mesh...
+2025-09-16 02:26:39,237 - __main__ - CRITICAL - Pipeline failed with error
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 265, in main
+    mesh, _, edge_map, vertex_map, fixed_mask, chains = setup_geometry(
+                                                        ^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 122, in setup_geometry
+    chains = build_edge_chains(nodes_np, edges_np, edge_divs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\mesh\chain\build_chains.py", line 67, in build_edge_chains
+    divisions = edge_divisions.get(edge_idx, 0)
+                ^^^^^^^^^^^^^^^^^^
+AttributeError: 'numpy.ndarray' object has no attribute 'get'
+2025-09-16 02:26:39,239 - __main__ - CRITICAL - Unhandled exception in main
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 265, in main
+    mesh, _, edge_map, vertex_map, fixed_mask, chains = setup_geometry(
+                                                        ^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 122, in setup_geometry
+    chains = build_edge_chains(nodes_np, edges_np, edge_divs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\mesh\chain\build_chains.py", line 67, in build_edge_chains
+    divisions = edge_divisions.get(edge_idx, 0)
+                ^^^^^^^^^^^^^^^^^^
+AttributeError: 'numpy.ndarray' object has no attribute 'get'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 299, in <module>
+    result = main(
+             ^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 294, in main
+    raise RuntimeError(f"Geometric matching pipeline failed: {str(e)}") from e
+RuntimeError: Geometric matching pipeline failed: 'numpy.ndarray' object has no attribute 'get'
+2025-09-16 02:52:43,000 - __main__ - INFO - Starting geometric matching pipeline
+2025-09-16 02:52:43,000 - __main__ - INFO - Geometry: G:\flex_comsol\apps\static_steady\geo_match\geometry.yaml
+2025-09-16 02:52:43,000 - __main__ - INFO - Targets directory: G:\flex_comsol\apps\static_steady\geo_match\targets
+2025-09-16 02:52:43,000 - __main__ - INFO - Configuration: G:\flex_comsol\apps\static_steady\geo_match\config.yaml
+2025-09-16 02:52:43,008 - __main__ - INFO - Processing geometry and building mesh...
+2025-09-16 02:52:43,008 - __main__ - CRITICAL - Pipeline failed with error
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 265, in main
+    mesh, _, edge_map, vertex_map, fixed_mask, chains = setup_geometry(
+                                                        ^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 122, in setup_geometry
+    chains = build_edge_chains(nodes_np, edges_np, edge_divs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\mesh\chain\build_chains.py", line 67, in build_edge_chains
+    divisions = edge_divisions.get(edge_idx, 0)
+                ^^^^^^^^^^^^^^^^^^
+AttributeError: 'numpy.ndarray' object has no attribute 'get'
+2025-09-16 02:52:43,009 - __main__ - CRITICAL - Unhandled exception in main
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 265, in main
+    mesh, _, edge_map, vertex_map, fixed_mask, chains = setup_geometry(
+                                                        ^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 122, in setup_geometry
+    chains = build_edge_chains(nodes_np, edges_np, edge_divs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\mesh\chain\build_chains.py", line 67, in build_edge_chains
+    divisions = edge_divisions.get(edge_idx, 0)
+                ^^^^^^^^^^^^^^^^^^
+AttributeError: 'numpy.ndarray' object has no attribute 'get'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 299, in <module>
+    result = main(
+             ^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 294, in main
+    raise RuntimeError(f"Geometric matching pipeline failed: {str(e)}") from e
+RuntimeError: Geometric matching pipeline failed: 'numpy.ndarray' object has no attribute 'get'
+2025-09-16 03:54:20,970 - __main__ - INFO - Starting geometric matching pipeline
+2025-09-16 03:54:20,970 - __main__ - INFO - Geometry: G:\flex_comsol\apps\static_steady\geo_match\geometry.yaml
+2025-09-16 03:54:20,971 - __main__ - INFO - Targets directory: G:\flex_comsol\apps\static_steady\geo_match\targets
+2025-09-16 03:54:20,971 - __main__ - INFO - Configuration: G:\flex_comsol\apps\static_steady\geo_match\config.yaml
+2025-09-16 03:54:20,979 - __main__ - INFO - Processing geometry and building mesh...
+2025-09-16 03:54:20,979 - __main__ - CRITICAL - Pipeline failed with error
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 265, in main
+    mesh, _, edge_map, vertex_map, fixed_mask, chains = setup_geometry(
+                                                        ^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 122, in setup_geometry
+    chains = build_edge_chains(nodes_np, edges_np, edge_divs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\mesh\chain\build_chains.py", line 67, in build_edge_chains
+    divisions = edge_divisions.get(edge_idx, 0)
+                ^^^^^^^^^^^^^^^^^^
+AttributeError: 'numpy.ndarray' object has no attribute 'get'
+2025-09-16 03:54:20,980 - __main__ - CRITICAL - Unhandled exception in main
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 265, in main
+    mesh, _, edge_map, vertex_map, fixed_mask, chains = setup_geometry(
+                                                        ^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 122, in setup_geometry
+    chains = build_edge_chains(nodes_np, edges_np, edge_divs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\flex_comsol\core\mesh\chain\build_chains.py", line 67, in build_edge_chains
+    divisions = edge_divisions.get(edge_idx, 0)
+                ^^^^^^^^^^^^^^^^^^
+AttributeError: 'numpy.ndarray' object has no attribute 'get'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 299, in <module>
+    result = main(
+             ^^^^^
+  File "G:\flex_comsol\apps\static_steady\geo_match\main.py", line 294, in main
+    raise RuntimeError(f"Geometric matching pipeline failed: {str(e)}") from e
+RuntimeError: Geometric matching pipeline failed: 'numpy.ndarray' object has no attribute 'get'
