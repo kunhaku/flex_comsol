@@ -1,0 +1,2 @@
+# _config.yaml
+targets: [1, 2]  # This will load both 1.yaml and 2.yaml

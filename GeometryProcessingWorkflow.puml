@@ -1,0 +1,89 @@
+sequenceDiagram
+  autonumber
+  participant CLI as CLI/用户
+  participant Main as __main__
+  participant Run as run(cfg, config_path)
+  participant GP as GeometryProcessor
+  participant Mesh as build_mesh
+  participant Map as _build_boundary_map
+  participant Demap as _build_deform_edge_map_from_chain
+  participant Fix as _build_fixed_mask_from_chain
+  participant Tgt as _build_deform_targets_from_chain
+  participant ForceYAML as _force_from_target_yaml
+  participant ForceViz as assign_and_visualize_forces
+  participant Spring as _springs_from_triangles
+  participant Lbfgs as train_lbfgs
+  participant WarpE as WarpEnergyFunction.apply
+  participant Save as save_artifacts
+
+  CLI ->> Main: 执行脚本（解析 --config）
+  Main ->> Run: run(cfg, config_path)
+
+  Note over Run: 1) 初始化与输出目录准备
+  Run ->> Run: prepare_run(outdir=None, cfg_obj=cfg)\nwp.init(), set_default_dtype
+
+  Note over Run,GP: 2) 载入配置与几何
+  Run ->> Run: _load_configs(config_path)\n→ 返回 geometry_yaml, ForceCase[]
+  Run ->> GP: 构造/读取几何并 generate_nodes()
+  Run ->> Run: _edges_dict_from_processor(gp)
+
+  loop 遍历每个 ForceCase
+    Run ->> Run: _apply_target_vertex_overrides(gp, case.force_config)\n→ 可能返回 gp_target
+    Run ->> GP: plot_geometry_comparison(gp, gp_target或gp)
+  end
+
+  Note over Run,Mesh: 3) 构建网格
+  Run ->> Run: _edge_divisions_from_yaml(gp)
+  Run ->> Mesh: build_mesh(...edge_divisions=...)
+  Mesh -->> Run: nodes, triangles
+
+  Note over Run,Map: 4) 建立边界映射
+  Run ->> Map: _build_boundary_map(gp, nodes, triangles)
+  Map -->> Run: gp2mesh_map, edge_to_mesh_chain
+
+  Note over Run,Demap,Fix,Tgt: 5) 由链构造形变与固定
+  Run ->> Demap: deform 边→mesh 节点链
+  Run ->> Fix: constrain 边→fixed mask
+  Run ->> Tgt: 目标插值（先用首案 target_vertices）
+  Run ->> Run: 可选 find_focus_target_index(...)
+
+  Note over Run,Spring: 6) 弹簧与参数
+  Run ->> Spring: _springs_from_triangles(triangles)
+  Spring -->> Run: spring_pairs, spring_pairs_np
+  Run ->> Run: 计算 rest_lengths, 创建 spring_k, k2 并 clamp
+
+  Note over Run,ForceYAML,ForceViz: 7) 为每案生成外力并可视化
+  loop 每个 ForceCase
+    Run ->> ForceYAML: _force_from_target_yaml(nodes, case.force_config, chain)
+    ForceYAML -->> Run: load_nodes, load_vectors_dict
+    Run ->> ForceViz: assign_and_visualize_forces(..., show_plot=True)
+  end
+
+  Note over Run,ForceViz,Tgt: 8) 训练前准备 per-case 数据
+  loop 每个 ForceCase
+    Run ->> Tgt: _build_deform_targets_from_chain(nodes, case.target_vertices, demap)
+    Run ->> ForceViz: assign_and_visualize_forces(..., show_plot=False)\n→ external_force_np
+  end
+
+  Note over Run,Lbfgs,WarpE: 9) 多任务多 epoch 训练（交替优化）
+  loop epoch = 1..mt_epochs
+    loop 遍历每个 prepared_case
+      Run ->> Run: 构造 positions_param/掩码/目标/外力
+      Run ->> Run: init_force_tensors / prepare_initial_load_forces
+      par 交替阶段（多次调用）
+        Run ->> Lbfgs: train_lbfgs(params, masks, targets, ...)\n（内部调用 energy_phys_fn）
+        Lbfgs ->> WarpE: WarpEnergyFunction.apply(...)
+        WarpE -->> Lbfgs: 能量与梯度
+        Lbfgs -->> Run: 训练结果 result
+      end
+      Run ->> Run: _unpack_train_result(result, positions_param)
+    end
+  end
+
+  Note over Run,Save: 10) 保存每案结果与汇总
+  loop 每个案例
+    Run ->> Save: save_artifacts(...各类张量/参数/loss...)
+    Save -->> Run: 输出路径
+  end
+  Run ->> Run: 写出 summary.json
+  Run -->> Main: 返回结果（outdir/paths/summary/历史等）

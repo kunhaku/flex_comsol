@@ -1,6 +1,0 @@
-name: case_a
-targets:
-  - {vertex: 3, pos: [1.0, 1.05]}
-focus_vertex_id: 3
-loads:
-  - {type: edge_uniform, edge: [3,4], pick: "endpoints", total_force: 0.05, direction: [0,1], trainable: false}
